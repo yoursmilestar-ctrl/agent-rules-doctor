@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agent Rules Doctor"
+  short_description: "Audit AGENTS.md, CLAUDE.md, and Copilot instruction files before agents follow them."
+  default_prompt: "Use $agent-rules-doctor to audit this repo's AI coding agent instruction files for risky directives, conflicts, stale links, and missing verification guidance."
+
+policy:
+  allow_implicit_invocation: true

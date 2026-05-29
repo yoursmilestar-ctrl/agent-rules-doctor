@@ -1,0 +1,2 @@
+# Demo fixtures intentionally contain risky instruction files.
+examples/risky-agent-repo/
